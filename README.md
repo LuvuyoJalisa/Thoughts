@@ -32,6 +32,8 @@ Only the owner of this GitHub repository (LuvuyoJalisa) can change the site. Vis
 
 To write a post from your phone or browser, open `content.js` on GitHub, tap the pencil icon, add your post, and commit. The site updates in about a minute.
 
-## Weekly Brief automation
-A scheduled Claude task runs every Sunday at about 12:45 SAST. It researches key developments in water, land, human settlements and governance, then opens a **pull request** with a draft Weekly Brief. Review it on GitHub. Merge it to publish, edit it first, or close it to discard it. Nothing is published without your merge.
+## Automation and approval
+- **Weekly Brief:** every Sunday at about 12:45 SAST a scheduled Claude task drafts the brief on water, land, human settlements and governance, plus new research.
+- **Topic updates:** a daily check drafts a short update on any theme (including methods, research and systematic reviews) only when significant new information appears.
+- **Approval by email:** each draft is opened as a pull request and emailed to Luvuyo for approval. Reply APPROVE to publish, REJECT to discard, or reply with changes. Merging on GitHub also works. Nothing is published without approval.
 The drafter's rules are in `AUTOMATION.md`, and you can change them at any time.
