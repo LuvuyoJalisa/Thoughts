@@ -24,7 +24,7 @@ const SITE = {
   subscribeBlurb: "A Weekly Brief on key developments and a weekly opinion, plus guides on methods, research and systematic reviews. Free, no spam, unsubscribe any time.",
   // Newsletter sign-ups. provider: "substack" or "buttondown".
   // username: your Substack address name (NAME.substack.com) or your Buttondown username.
-  newsletter: { provider: "", username: "" }
+  newsletter: { provider: "substack", username: "luvuyojalisa" }
 };
 
 const SECTIONS = [
