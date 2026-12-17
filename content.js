@@ -44,6 +44,67 @@ const LEARN_PATH = ["research-question", "choosing-a-method", "read-a-paper", "w
 
 const POSTS = [
 {
+  id: "weekly-brief-2026-12-21",
+  section: "brief",
+  title: "Weekly Brief: Joburg's taps run dry as the world pledges billions for water",
+  dek: "Johannesburg's supply crisis, a Cape Town eviction ruling, a court challenge to expropriation, the Coalitions Bill, and new research on audits, restitution spending and sanitation.",
+  date: "2026-12-21",
+  body: `
+*Weekly Brief: compiled from public sources and reviewed by Luvuyo Jalisa before publication.*
+
+## This week at a glance
+- Johannesburg Water reported severe bulk supply constraints across several systems, and Cosmo City residents described going up to two weeks without reliable water.
+- The 2026 UN Water Conference closed in Abu Dhabi with billions in financing pledges and a new four-country aquifer agreement in West Africa.
+- The Western Cape High Court ordered 226 Hope Street occupiers out of three central Cape Town buildings by 31 March 2027.
+- Public comment on the municipal "Coalitions Bill" closed on 15 December; hearings start in February 2027.
+- A legal challenge to expropriation without compensation in Nelson Mandela Bay also targets the 2024 Expropriation Act.
+
+## Water
+### Johannesburg's bulk supply falters
+Johannesburg Water said several central systems (Palmiet, Swartkopjes and Eikenhof) had faced severe incoming supply constraints since about 9 December, leaving parts of Central Johannesburg, Commando, Randburg, Roodepoort and Soweto with low pressure or no water. A power incident at Rand Water's Eikenhof facility on 11 December slowed recovery, and some reservoirs remained critically low. At the same time, City Power reported 4,308 outstanding electricity fault calls. [Sowetan, 14 December](https://www.sowetan.co.za/news/2026-12-14-joburg-residents-face-prolonged-power-and-water-outages/)
+
+### Cosmo City: "We cannot bathe, we cannot cook"
+Residents of Cosmo City described up to two weeks without reliable water. One resident of Extension 6 reported eight days without supply, with water being sold at R30 for 20 litres, and residents protested the previous week. Johannesburg Water attributed the pressure to high consumption, limited bulk supply and low reservoir levels. [The National, 14 December](https://thenational.co.za/news/2026-12-14-we-cannot-bathe-we-cannot-cook-cosmo-city-residents-demand-reliable-water/)
+
+### UN Water Conference ends with financing pledges
+The 2026 UN Water Conference, co-hosted by the United Arab Emirates and Senegal, closed on 10 December with close to 12,000 participants. Outcomes included US$43.2 billion in financing announced by the UAE, a Water.org coalition aiming to mobilise US$10 billion for 100 million people, and an agreement by Senegal, The Gambia, Guinea-Bissau and Mauritania to jointly manage the Senegal-Mauritania Aquifer Basin. The conference's own leadership stressed that pledges must now become delivery. [United Nations, 10 December](https://www.un.org/sustainabledevelopment/blog/2026/12/closing-press-release-2026-un-water-conference/)
+
+## Land
+### Expropriation without compensation goes to court in Nelson Mandela Bay
+*Reported 8 December.* Sakeliga has asked the Eastern Cape High Court to set aside Nelson Mandela Bay Municipality's decision to expropriate two properties in Bethelsdorp without compensation, reportedly for a new township development. It also wants the 2024 Expropriation Act declared unconstitutional. The Act is not yet in force because it awaits a commencement date, and a ruling on separate DA and AfriForum challenges, heard in the Western Cape High Court in August, is still pending. [EWN, 8 December](https://www.ewn.co.za/2026/12/08/npo-sakeliga-challenges-expropriation-without-compensation-in-eastern-cape-court)
+
+## Human Settlements
+### Hope Street occupiers ordered out by March 2027
+The Western Cape High Court has ordered the eviction of 226 named occupiers from three Hope Street buildings in central Cape Town by 31 March 2027. Households that accept temporary emergency accommodation cannot be evicted until the City provides it. The City has offered 40 serviced sites at Wolwerivier, about 30 km from the CBD. Residents, many of them women-headed households, say moving there would cut them off from jobs and schools. In her judgment, Judge Melanie Holderness pointed to "the enduring legacy of spatial apartheid". [The National, 12 December](https://thenational.co.za/news/2026-12-12-more-than-200-hope-street-occupiers-face-eviction-from-cape-town-buildings/)
+
+### Housing and water, linked at the global level
+At the UN Water Conference, UN-Habitat cited its 2026 SDG 11 report's estimate that 1.16 billion people live in slums, within a wider group of more than 3 billion people who lack adequate housing. It argued that progress on urban drinking water is closely tied to chronic underinvestment in upgrading informal settlements. [UN-Habitat](https://unhabitat.org/2026unwc)
+
+## Governance
+### Coalitions Bill: comments closed, hearings in February
+Written submissions on the Local Government: Municipal Structures Amendment Bill, informally called the "Coalitions Bill", closed on 15 December 2026. The Bill would set rules for coalition arrangements, dispute resolution and executive structures in hung councils. Committee hearings are expected from February 2027, and the Bill will not be in force before the local government elections. [Acts Online](https://www.acts.co.za/news/blog/2026/11/coalition-bill-national-assembly-call-for-submissions)
+
+### Water services licensing under discussion
+*Reported 7 December.* The Water Services Amendment Bill, currently out for public consultation, could make licensing of water services providers compulsory. That would push struggling municipalities to review how they deliver water and sanitation, including through the Section 78 process of the Municipal Systems Act. [Infrastructure News, 7 December](https://infrastructurenews.co.za/2026/12/07/water-services-amendment-bill-moves-section-78-into-the-spotlight/)
+
+## New articles and research
+- **Report:** Auditor-General of South Africa (2026). *Consolidated general report on local government audit outcomes 2024-25 (MFMA)*. [AGSA](https://mfma-2025.agsa.co.za/pages/overview). This is the last general report before the local government elections. It concludes that councils of the current administration made "limited progress" on governance and service delivery, while noting fewer repeat disclaimed opinions and more timely financial statements.
+- **Report:** Portfolio Committee on Land Reform and Rural Development (2026, 19 November). *Preliminary Budgetary Review and Recommendations Report*. [Parliament of South Africa](https://www.parliament.gov.za/press-releases/media-statement-land-reform-committee-adopts-preliminary-budgetary-review-and-recommendations-report). The department spent 75.1% of R10.468 billion, leaving R2.603 billion unspent, mostly money meant for restitution beneficiaries. It met 15 of its 23 targets, its lowest in five years, settled 239 land claims against a target of 281, and allocated 35,539 hectares against 44,000. The findings are provisional until audited.
+- **Systematic review:** Russo Rickson, B., et al. (2026). *Psychosocial facilitators and barriers in sanitation facility ownership and utilisation in resource-poor settings: A systematic review*. Cureus. [Read it](https://www.cureus.com/articles/555789-psychosocial-facilitators-and-barriers-in-sanitation-facility-ownership-and-utilisation-in-resource-poor-settings-a-systematic-review). Thirty studies, reported to PRISMA 2020 and appraised with MMAT. Owning a toilet doesn't guarantee using it: water scarcity, poor maintenance, social norms and cultural beliefs all shape use. The authors call for behaviour-change work alongside infrastructure. It's a useful worked example for the [systematic review guide](#post-systematic-review-steps).
+- **Journal article:** Wittmann, C. D., de Louw, P. G. B., et al. (2026). *Drought mitigation as a driver of flood hazard: Assessing the trade-offs induced by natural water retention measures*. Journal of Flood Risk Management. [doi:10.1111/jfr3.70296](https://doi.org/10.1111/jfr3.70296). Studying lowland catchments, the authors show that holding more water in the landscape to fight drought can raise local and downstream flood hazard. This is a reminder that water policy has to plan for droughts and floods together.
+
+## Recently on Thoughts
+- [Systematic reviews, step by step](#post-systematic-review-steps): a plain-language walk through the method at the top of most evidence hierarchies.
+- [Water is not only scarce. It is unevenly shared](#post-water-access-not-scarcity): why the difference between physical and economic water scarcity matters.
+- [Who owns the ground beneath us? A primer on land tenure](#post-land-tenure-primer): understanding the range of land rights.
+
+## Questions to watch
+1. Beyond water tankers, what is Johannesburg's plan to restore reliable bulk supply, and who gets water first while it is short?
+2. Will the Hope Street households be offered accommodation close to the work and schools they depend on, or moved 30 km away?
+3. Will the courts rule on the Expropriation Act before it takes effect, and can restitution spending catch up with the backlog?
+`
+},
+{
   id: "systematic-review-steps",
   section: "reviews",
   title: "Systematic reviews, step by step",
