@@ -15,8 +15,8 @@
    ===================================================================== */
 
 const SITE = {
-  title: "Ground Truth",
-  initials: "GT",
+  title: "Thoughts",
+  initials: "Th",
   tagline: "Thinking out loud about society, water, land, settlements and governance, and teaching the research methods behind good evidence.",
   author: "Luvuyo Jalisa",
   authorInitials: "LJ",
