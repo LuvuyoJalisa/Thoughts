@@ -5,7 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thoughts</title>
 <meta name="description" content="Essays on society, water, land, human settlements and governance, plus plain-language lessons on research methods and systematic reviews.">
-<link rel="stylesheet" href="styles.css">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<script>
+  /* Always load the newest version: add a fresh stamp to every file so no phone or laptop reuses an old copy. */
+  window.__v = Date.now();
+  document.write('<link rel="stylesheet" href="styles.css?v=' + window.__v + '">');
+</script>
+<noscript><link rel="stylesheet" href="styles.css"></noscript>
 </head>
 <body>
 <header class="masthead">
@@ -40,7 +48,16 @@
   </div>
 </footer>
 
-<script src="content.js"></script>
-<script src="app.js"></script>
+<script>
+  document.write('<script src="content.js?v=' + window.__v + '"><\/script>');
+  document.write('<script src="app.js?v=' + window.__v + '"><\/script>');
+  /* Phones often restore an old tab from memory; reload it when it comes back after a while. */
+  window.addEventListener('pageshow', function (e) { if (e.persisted) location.reload(); });
+  var __hiddenAt = 0;
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) { __hiddenAt = Date.now(); }
+    else if (__hiddenAt && Date.now() - __hiddenAt > 5 * 60 * 1000) { location.reload(); }
+  });
+</script>
 </body>
 </html>
