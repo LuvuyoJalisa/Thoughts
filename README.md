@@ -32,6 +32,9 @@ Only the owner of this GitHub repository (LuvuyoJalisa) can change the site. Vis
 
 To write a post from your phone or browser, open `content.js` on GitHub, tap the pencil icon, add your post, and commit. The site updates in about a minute.
 
+## Shutdown switch
+To undo everything (automation, email access, the site and your data), see `SHUTDOWN.md`.
+
 ## Automation and approval
 - **Weekly Brief:** every Sunday at about 12:45 SAST a scheduled Claude task drafts the brief on water, land, human settlements and governance, plus new research.
 - **Topic updates:** a daily check drafts a short update on any theme (including methods, research and systematic reviews) only when significant new information appears.
