@@ -44,11 +44,11 @@ const LEARN_PATH = ["research-question", "choosing-a-method", "read-a-paper", "w
 
 const POSTS = [
 {
-  id: "weekly-brief-2026-12-21",
+  id: "weekly-brief-2026-12-18",
   section: "brief",
   title: "Weekly Brief: Joburg's taps run dry as the world pledges billions for water",
   dek: "Johannesburg's supply crisis, a Cape Town eviction ruling, a court challenge to expropriation, the Coalitions Bill, and new research on audits, restitution spending and sanitation.",
-  date: "2026-12-21",
+  date: "2026-12-18",
   body: `
 *Weekly Brief: compiled from public sources and reviewed by Luvuyo Jalisa before publication.*
 
