@@ -77,6 +77,10 @@ The 2026 UN Water Conference, co-hosted by the United Arab Emirates and Senegal,
 ### Hope Street occupiers ordered out by March 2027
 The Western Cape High Court has ordered the eviction of 226 named occupiers from three Hope Street buildings in central Cape Town by 31 March 2027. Households that accept temporary emergency accommodation cannot be evicted until the City provides it. The City has offered 40 serviced sites at Wolwerivier, about 30 km from the CBD. Residents, many of them women-headed households, say moving there would cut them off from jobs and schools. In her judgment, Judge Melanie Holderness pointed to "the enduring legacy of spatial apartheid". [The National, 12 December](https://thenational.co.za/news/2026-12-12-more-than-200-hope-street-occupiers-face-eviction-from-cape-town-buildings/)
 
+On 17 December 2026, the Western Cape High Court set aside the Independent Appeal Tribunal’s 6 May 2024 decision blocking social housing for 150 families on the City-owned Earl Street site in Woodstock, reinstating Heritage Western Cape’s conditional approval. The three-judge bench held that the Tribunal acted ultra vires and failed to perform the mandatory balancing exercise under section 38(3)(d) of the NHRA, stressing—in line with Adonisi—that heritage legislation exists to safeguard genuine cultural significance, not “to preserve suburban exclusivity or insulate neighbouring property values from constitutionally mandated spatial integration”.
+
+I will be following the Portfolio Committee on Human Settlements to see whether they have this on their radar 
+
 ### Housing and water, linked at the global level
 At the UN Water Conference, UN-Habitat cited its 2026 SDG 11 report's estimate that 1.16 billion people live in slums, within a wider group of more than 3 billion people who lack adequate housing. It argued that progress on urban drinking water is closely tied to chronic underinvestment in upgrading informal settlements. [UN-Habitat](https://unhabitat.org/2026unwc)
 
