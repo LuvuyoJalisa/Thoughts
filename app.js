@@ -257,13 +257,35 @@
     SECTIONS.filter(s => s.learn).map(s => `<a href="#section-${s.id}">${esc(s.name)}</a>`).join("") +
     `<a href="#archive">Archive</a><a href="#about">About</a>`;
 
-  document.getElementById("subscribeForm").addEventListener("submit", e => {
-    e.preventDefault();
-    const note = document.getElementById("formNote");
-    if (SITE.subscribeUrl) { window.open(SITE.subscribeUrl, "_blank", "noopener"); note.textContent = "Thanks! Finish signing up in the new tab."; }
-    else note.textContent = "Thanks! The newsletter is launching soon.";
-    e.target.reset();
-  });
+  /* ---------- newsletter ---------- */
+  const NL = SITE.newsletter || {};
+  const nlUser = String(NL.username || "").trim().replace(/[^A-Za-z0-9_-]/g, "");
+  const form = document.getElementById("subscribeForm");
+  const note = document.getElementById("formNote");
+  if (NL.provider === "substack" && nlUser) {
+    // Substack's official embed handles sign-up and confirmation itself.
+    const frame = document.createElement("iframe");
+    frame.src = `https://${nlUser}.substack.com/embed`;
+    frame.title = "Subscribe to the newsletter";
+    frame.className = "substack-embed";
+    frame.loading = "lazy";
+    form.replaceWith(frame);
+  } else if (NL.provider === "buttondown" && nlUser) {
+    // Buttondown accepts a plain form post and emails a confirmation link.
+    form.action = `https://buttondown.com/api/emails/embed-subscribe/${nlUser}`;
+    form.method = "post";
+    form.target = "_blank";
+    form.querySelector("input[type=email]").name = "email";
+    form.addEventListener("submit", () => {
+      note.textContent = "Almost done! Check your inbox and click the confirmation link.";
+      setTimeout(() => form.reset(), 100);
+    });
+  } else {
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      note.textContent = "Sign-ups open very soon. Please check back shortly.";
+    });
+  }
 
   document.addEventListener("click", e => {
     if (e.target.matches("[data-scroll-subscribe]")) {

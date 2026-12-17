@@ -22,9 +22,9 @@ const SITE = {
   authorInitials: "LJ",
   authorBio: "I'm Luvuyo Jalisa, a writer and researcher working on water, land, human settlements and governance. I publish a weekly opinion piece and plain-language guides to research methods, so that more people can read, question and produce evidence.",
   subscribeBlurb: "A Weekly Brief on key developments and a weekly opinion, plus guides on methods, research and systematic reviews. Free, no spam, unsubscribe any time.",
-  // Paste a newsletter form link here (Substack, Buttondown, Mailchimp...).
-  // Leave empty to show a "coming soon" message when people subscribe.
-  subscribeUrl: ""
+  // Newsletter sign-ups. provider: "substack" or "buttondown".
+  // username: your Substack address name (NAME.substack.com) or your Buttondown username.
+  newsletter: { provider: "", username: "" }
 };
 
 const SECTIONS = [

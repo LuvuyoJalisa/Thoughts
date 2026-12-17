@@ -129,3 +129,4 @@ a{color:inherit}
 .brief-banner strong{font-family:var(--serif);font-size:1.45rem;line-height:1.25}
 .brief-dek{color:#d5dbd8}
 .brief-cta{color:#9fd3cc;font-weight:600;font-size:.92rem;margin-top:4px}
+.substack-embed{width:100%;max-width:480px;height:150px;border:1px solid var(--line);border-radius:10px;background:#fff;margin:18px auto 6px;display:block}
