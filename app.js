@@ -86,8 +86,9 @@
 
   /* ---------- views ---------- */
   function home() {
-    const feature = posts.find(p => p.featured) || posts[0];
-    const side = posts.filter(p => p !== feature).slice(0, 4);
+    const brief = posts.find(p => p.section === "brief");
+    const feature = posts.find(p => p.featured && p !== brief) || posts.find(p => p !== brief) || posts[0];
+    const side = posts.filter(p => p !== feature && p !== brief).slice(0, 4);
     const blocks = SECTIONS.map(s => {
       const list = posts.filter(p => p.section === s.id && p !== feature).slice(0, 2);
       if (!list.length) return "";
@@ -97,7 +98,14 @@
         ${list.map(row).join("")}
       </section>`;
     }).join("");
-    return `
+    const briefBanner = brief ? `
+      <a class="brief-banner" href="#post-${brief.id}">
+        <span class="brief-label">This week's brief · ${fmtDate(brief.date)}</span>
+        <strong>${esc(brief.title)}</strong>
+        <span class="brief-dek">${esc(brief.dek)}</span>
+        <span class="brief-cta">Read the key developments and new research →</span>
+      </a>` : "";
+    return `${briefBanner}
       <section class="hero">
         <article class="feature">
           <a href="#post-${feature.id}" class="feature-img" aria-hidden="true" tabindex="-1">${esc(feature.title)}</a>

@@ -123,3 +123,9 @@ a{color:inherit}
 }
 .feature-img,.thumb{text-decoration:none}
 .prose .box p{margin:.4rem 0}
+.brief-banner{display:grid;gap:4px;margin:24px 0 0;padding:20px 24px;border-radius:12px;background:var(--ink);color:#fff;text-decoration:none}
+.brief-banner:hover{background:#2a3330}
+.brief-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:#9fd3cc;font-weight:700}
+.brief-banner strong{font-family:var(--serif);font-size:1.45rem;line-height:1.25}
+.brief-dek{color:#d5dbd8}
+.brief-cta{color:#9fd3cc;font-weight:600;font-size:.92rem;margin-top:4px}
