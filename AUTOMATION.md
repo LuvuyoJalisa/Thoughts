@@ -34,6 +34,11 @@ A daily check scans each theme: Water, Land, Human Settlements, Governance, and 
 - Body: `## What happened`, `## Why it matters`, `## Sources` (each with a link), and one or two `## Questions to watch`. Facts only, no opinion in Luvuyo's voice. The same sourcing rules as the brief apply.
 - Never post more than one update per theme in the same week. If a story is already in an open draft, update that draft instead.
 
+## No repeats: cover only what is new since the last brief
+- Each brief covers only the days since the previous published brief (for example, 19 to 24 December after the 18 December brief). Say the date range in the italic top line.
+- Before drafting, read the previous brief in content.js. Do not repeat a story it already covered (for example, Johannesburg water in the 18 December brief) unless there is a genuinely new development, and then cover only the new part.
+- Older items may be included only if they are very valuable. Mark them clearly as older (for example, "Status check, older than this week but important").
+
 ## Coverage (South Africa first, then the rest of Africa, then global)
 - **Water:** supply interruptions, municipal water infrastructure, sanitation, drought and floods, water policy and regulation, tariffs.
 - **Land:** land reform, expropriation and restitution, tenure, court rulings, communal and customary land.
