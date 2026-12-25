@@ -44,6 +44,59 @@ const LEARN_PATH = ["research-question", "choosing-a-method", "read-a-paper", "w
 
 const POSTS = [
 {
+  id: "weekly-brief-2026-12-25",
+  section: "brief",
+  title: "Weekly Brief: Fire in Alexandra, water back in Nama Khoi, and mayors chase R484 billion",
+  dek: "The 19 December Alexandra fires and the housing grant directive that followed, water restored in Nama Khoi, new mayors' debt drives, the Expropriation Act still waiting to start, and new evidence syntheses.",
+  date: "2026-12-25",
+  body: `
+*Weekly Brief: compiled from public sources and reviewed by Luvuyo Jalisa before publication. Covers 19 to 24 December 2026.*
+
+## This week at a glance
+- Two fires in Alexandra on 19 December killed a woman and left nearly 50 families homeless. On 22 December the national Department of Human Settlements directed Johannesburg to use its informal settlements grant to help them.
+- The Department of Water and Sanitation says water has been restored to all areas of Nama Khoi in the Northern Cape after outages from October.
+- Newly elected mayors have launched debt-collection drives. Consumers owe municipalities R484.5 billion, and councils collect 63.9% of what they bill.
+- Two years after it was signed, the Expropriation Act still has no commencement date.
+
+## Human Settlements
+### Alexandra fires: a death, displaced families, and a grant directive
+Two separate fires in Alexandra, north of Johannesburg, on 19 December killed a woman and destroyed about 15 shacks, affecting nearly 50 families. Early reports gave higher counts. On 22 December the national Department of Human Settlements directed the City of Johannesburg to use part of the 1% allocation in its 2026/27 Informal Settlements Upgrading Programme Grant for emergency help: building materials, temporary residential units, emergency accommodation and repairs. The department did not say how much money is involved or when the help must be delivered. It said illegal electricity connections are suspected as the cause, but this has not been confirmed. [The National, 23 December](https://thenational.co.za/news/2026-12-23-joburg-ordered-to-fast-track-emergency-housing-for-alexandra-fire-victims/)
+
+SASSA provided hot meals, mattresses, blankets and emergency financial support to displaced families. [IOL, 21 December](https://iol.co.za/news/south-africa/2026-12-21-alexandra-fire-sassa-steps-in-with-hot-meals-mattresses-and-emergency-relief-for-displaced-families/) The Gauteng government also announced a permanent disaster command council after the fire. [Inside Metros, 21 December](https://insidemetros.co.za/2026/12/21/gauteng-establishes-permanent-disaster-command-council-following-fatal-alex-fire/)
+
+Fires in dense informal settlements recur every summer. The 1% emergency allocation exists for exactly this, but how quickly it reaches families is the real test.
+
+## Water
+### Supply restored in Nama Khoi, but the system is fragile
+The Department of Water and Sanitation says water has been restored to all affected areas of Nama Khoi Local Municipality in the Northern Cape, after disruptions that ran from October into December. It linked the outages to recurring pipe bursts and ageing regional infrastructure. It warned that weekend pipeline failures still forced temporary cuts for repairs, and that reservoirs were at about 40% in most areas. Tankers remain on standby, and the department is meeting weekly with Vaal Central Water and the municipality. [SAnews](https://www.sanews.gov.za/south-africa/water-supply-restored-across-nama-khoi-communities)
+
+## Governance
+### New mayors go after unpaid municipal bills
+Mayors elected after the November local government elections have launched debt-collection drives in Johannesburg, Tshwane, Nelson Mandela Bay, eThekwini and Msunduzi, including cutting water and electricity to non-paying properties. The October medium-term budget put consumer debt owed to municipalities at R484.5 billion by June 2026, with councils collecting only 63.9% of what they bill. The report warns that closing a hole of nearly half a trillion rand "will take more than festive theatre". [Moneyweb, 23 December](https://www.moneyweb.co.za/news/south-africa/new-mayors-go-to-war-against-municipal-non-payers/)
+
+Collection matters, because municipalities that do not collect cannot pay Eskom or water boards. Cut-offs must still follow due process, and many households cannot pay. The indigent register is part of the answer.
+
+## Land
+### The Expropriation Act still awaits a start date
+*Status check, older than this week but important.* The Expropriation Act 13 of 2024 was signed in December 2024 and published in January 2025. It comes into force only when the President proclaims a date in the Gazette, and no such proclamation has been made. Until then, expropriations still fall under the 1975 Act. Court challenges by the DA, AfriForum and others are still pending. [Expropriation Act, 2024 (Laws.Africa)](https://lawlibrary.org.za/akn/za/act/2024/13/eng@2025-01-24)
+
+## New articles and research
+- **Meta-review:** *Reducing community violence: a meta-review* (2026, 16 December). Campbell Systematic Reviews, 22(4), open access. [Campbell Systematic Reviews](https://www.scilit.com/sources/5999). It brings together 169 systematic reviews. A "review of reviews" is a good example of how evidence synthesis scales up when a field has too many reviews for any single one to settle the question. See the [systematic review guide](#post-systematic-review-steps).
+- **Systematic review (older, very relevant):** *Climate shocks, smallholder migration and settlement in water catchment areas of Sub-Saharan Africa: a systematic review of linked socioeconomic and land-use association* (2026, 18 November). Frontiers in Water. [Read it](https://www.frontiersin.org/journals/water/articles/10.3389/frwa.2026.2004775/full). It follows PRISMA 2020 with a prespecified protocol. It connects all four themes of this site: climate pressure moves people, people settle in catchments, and that changes land use and water.
+
+## Recently on Thoughts
+- [Weekly Brief, 18 December](#post-weekly-brief-2026-12-18): Johannesburg's water crisis, the Hope Street ruling and the Earl Street judgment.
+- [Systematic reviews, step by step](#post-systematic-review-steps): a plain-language walk through the method.
+
+## Questions to watch
+1. How much of Johannesburg's informal settlements grant reaches Alexandra's families, and how quickly?
+2. Will Nama Khoi's supply hold through the summer peak, with reservoirs at about 40%?
+3. Do the mayors' debt drives protect indigent households and follow due process?
+4. When will the President proclaim a start date for the Expropriation Act, and will the court rulings come first?
+`
+},
+
+{
   id: "weekly-brief-2026-12-18",
   section: "brief",
   title: "Weekly Brief: Joburg's taps run dry as the world pledges billions for water",
